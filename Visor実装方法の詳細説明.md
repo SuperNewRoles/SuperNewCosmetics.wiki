@@ -39,6 +39,21 @@
   - adaptive(指定色で描画した部分をプレイヤーの色に合わせて変更。具体的な色は別画像参照)
   - behindHats(バイザーをハットの裏に重ねて表示する。)
 
+### テンプレート
+| オプション | Front |
+|:--|:--|
+| **画像** | <img src="https://github.com/SuperNewRoles/SuperNewRoles/assets/104145991/6c4424a6-7208-474a-ae92-3a4745ceb8c6" alt="SNCTemplate_VisorMain" title="SNCTemplate_VisorMain"> |
+
+- [Seono968](https://github.com/seono968)作成
+
+### adaptive属性
+| 画像 |
+|:--|
+| <img src="https://github.com/SuperNewRoles/SuperNewRoles/assets/104145991/b029237b-a4c9-4568-bfb9-b4ad368014d0" alt="SNCTemplate_ColorGuide" title="SNCTemplate_ColorGuide"> |
+
+- [Seono968](https://github.com/seono968)作成
+
+
 ## ファイル名 規則
 ### バイザー固有のデータ名について
 - バイザー名は半角英数字で記載して下さい。<br><br>
